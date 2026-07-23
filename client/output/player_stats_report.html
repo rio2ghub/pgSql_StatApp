@@ -1,0 +1,746 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Player Statistics Report</title>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+                .container { max-width: 1200px; margin: 0 auto; background-color: white; padding: 20px; border-radius: 8px; }
+                h1 { color: #333; border-bottom: 3px solid #0066cc; padding-bottom: 10px; }
+                .chart-container { margin: 30px 0; padding: 15px; background-color: #fafafa; border-radius: 5px; }
+                table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+                th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+                th { background-color: #0066cc; color: white; }
+                tr:hover { background-color: #f0f0f0; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>⚽ Player Statistics Report</h1>
+                <p>Generated from PostgreSQL database via FastAPI</p>
+                <div class="chart-container">
+                    <h2>Player Data Table</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Player ID</th>
+                                <th>Name</th>
+                                <th>Position</th>
+                                <th>Team</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+        
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Becker</td>
+                                <td>Goalkeeper</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Becker</td>
+                                <td>Goalkeeper</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Davies</td>
+                                <td>Defender</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Davies</td>
+                                <td>Defender</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Davies</td>
+                                <td>Defender</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Davies</td>
+                                <td>Defender</td>
+                                <td>Real Madrid</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Griezmann</td>
+                                <td>Forward</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Griezmann</td>
+                                <td>Forward</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Hakimi</td>
+                                <td>Defender</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Hakimi</td>
+                                <td>Defender</td>
+                                <td>Bayern Munich</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Hakimi</td>
+                                <td>Defender</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. Hakimi</td>
+                                <td>Defender</td>
+                                <td>Real Madrid</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. RÃ¼diger</td>
+                                <td>Defender</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. RÃ¼diger</td>
+                                <td>Defender</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. RÃ¼diger</td>
+                                <td>Defender</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. RÃ¼diger</td>
+                                <td>Defender</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>A. RÃ¼diger</td>
+                                <td>Defender</td>
+                                <td>Real Madrid</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>B. Fernandes</td>
+                                <td>Midfielder</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>B. Fernandes</td>
+                                <td>Midfielder</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>B. Fernandes</td>
+                                <td>Midfielder</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>B. Saka</td>
+                                <td>Forward</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>B. Saka</td>
+                                <td>Forward</td>
+                                <td>Bayern Munich</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>B. Saka</td>
+                                <td>Forward</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>B. Saka</td>
+                                <td>Forward</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>D. Raya</td>
+                                <td>Goalkeeper</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>D. Raya</td>
+                                <td>Goalkeeper</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>D. Rice</td>
+                                <td>Midfielder</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>D. Rice</td>
+                                <td>Midfielder</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>D. Rice</td>
+                                <td>Midfielder</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>D. Rice</td>
+                                <td>Midfielder</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>D. Rice</td>
+                                <td>Midfielder</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>D. Rice</td>
+                                <td>Midfielder</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>E. Haaland</td>
+                                <td>Forward</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>E. Haaland</td>
+                                <td>Forward</td>
+                                <td>Bayern Munich</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>E. Haaland</td>
+                                <td>Forward</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>E. Haaland</td>
+                                <td>Forward</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>Ederson M.</td>
+                                <td>Goalkeeper</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>Ederson M.</td>
+                                <td>Goalkeeper</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>Ederson M.</td>
+                                <td>Goalkeeper</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>Ederson M.</td>
+                                <td>Goalkeeper</td>
+                                <td>Real Madrid</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>F. Valverde</td>
+                                <td>Midfielder</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>F. Valverde</td>
+                                <td>Midfielder</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>F. Valverde</td>
+                                <td>Midfielder</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>F. Valverde</td>
+                                <td>Midfielder</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Donnarumma</td>
+                                <td>Goalkeeper</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Donnarumma</td>
+                                <td>Goalkeeper</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Donnarumma</td>
+                                <td>Goalkeeper</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Escalante</td>
+                                <td>Defender</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Escalante</td>
+                                <td>Defender</td>
+                                <td>Bayern Munich</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Escalante</td>
+                                <td>Defender</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Gavi</td>
+                                <td>Midfielder</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Gavi</td>
+                                <td>Midfielder</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Kobel</td>
+                                <td>Goalkeeper</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Kobel</td>
+                                <td>Goalkeeper</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Kobel</td>
+                                <td>Goalkeeper</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>G. Kobel</td>
+                                <td>Goalkeeper</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>H. Kane</td>
+                                <td>Forward</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>H. Kane</td>
+                                <td>Forward</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>H. Kane</td>
+                                <td>Forward</td>
+                                <td>Real Madrid</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Bellingham</td>
+                                <td>Midfielder</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Bellingham</td>
+                                <td>Midfielder</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Bellingham</td>
+                                <td>Midfielder</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Bellingham</td>
+                                <td>Midfielder</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Kounde</td>
+                                <td>Defender</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Kounde</td>
+                                <td>Defender</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Kounde</td>
+                                <td>Defender</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Kounde</td>
+                                <td>Defender</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Musiala</td>
+                                <td>Midfielder</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Musiala</td>
+                                <td>Midfielder</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Musiala</td>
+                                <td>Midfielder</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Musiala</td>
+                                <td>Midfielder</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>J. Musiala</td>
+                                <td>Midfielder</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>K. De Bruyne</td>
+                                <td>Midfielder</td>
+                                <td>Bayern Munich</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>K. De Bruyne</td>
+                                <td>Midfielder</td>
+                                <td>Borussia Dortmund</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>K. De Bruyne</td>
+                                <td>Midfielder</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>L. Martinez</td>
+                                <td>Forward</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>L. Martinez</td>
+                                <td>Forward</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>L. Martinez</td>
+                                <td>Forward</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>L. Martinez</td>
+                                <td>Forward</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>L. Martinez</td>
+                                <td>Forward</td>
+                                <td>Real Madrid</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>L. Mbappe</td>
+                                <td>Forward</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>L. Mbappe</td>
+                                <td>Forward</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Maignan</td>
+                                <td>Goalkeeper</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Maignan</td>
+                                <td>Goalkeeper</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Maignan</td>
+                                <td>Goalkeeper</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Maignan</td>
+                                <td>Goalkeeper</td>
+                                <td>Real Madrid</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Marquinhos</td>
+                                <td>Defender</td>
+                                <td>Barcelona</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Marquinhos</td>
+                                <td>Defender</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Marquinhos</td>
+                                <td>Defender</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Marquinhos</td>
+                                <td>Defender</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Marquinhos</td>
+                                <td>Defender</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Marquinhos</td>
+                                <td>Defender</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Odegaard</td>
+                                <td>Midfielder</td>
+                                <td>Arsenal</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Odegaard</td>
+                                <td>Midfielder</td>
+                                <td>Bayern Munich</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Odegaard</td>
+                                <td>Midfielder</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Odegaard</td>
+                                <td>Midfielder</td>
+                                <td>Paris Saint-Germain</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Salah</td>
+                                <td>Forward</td>
+                                <td>Inter Milan</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Salah</td>
+                                <td>Forward</td>
+                                <td>Juventus</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Salah</td>
+                                <td>Forward</td>
+                                <td>Liverpool</td>
+                            </tr>
+            
+                            <tr>
+                                <td>N/A</td>
+                                <td>M. Salah</td>
+                                <td>Forward</td>
+                                <td>Manchester City</td>
+                            </tr>
+            
+                        </tbody>
+                    </table>
+                </div>
+                <div class="chart-container">
+                    <p><small>Generated: C:\docs\Raj\Work_Codes\pgSql_StatApp</small></p>
+                </div>
+            </div>
+        </body>
+        </html>
+        
